@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Ugadi Vasanthii 🌸</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    background: radial-gradient(circle, #ffcc70, #ff8177, #ff4b6e);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Container */
+.container {
+    padding: 20px;
+}
+
+/* Glowing heading */
+h1 {
+    font-size: 34px;
+    text-shadow: 0 0 10px yellow, 0 0 20px orange;
+}
+
+h2 {
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+/* Image */
+img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 4px solid gold;
+    margin: 20px;
+    object-fit: cover;
+}
+
+/* Message */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Button */
+button {
+    background: gold;
+    color: #b30000;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+/* Flowers falling */
+.flower {
+    position: fixed;
+    top: -10px;
+    font-size: 20px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh);
+    }
+}
+
+/* Diyas floating */
+.diya {
+    position: fixed;
+    bottom: 0;
+    font-size: 24px;
+    animation: floatUp 6s linear infinite;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-100vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🌸 Happy Ugadi 🌸</h1>
+    <h2>Dear Vasanthii 💖</h2>
+
+    <img src="photo.jpg.jpeg" alt="Vasanthii">
+
+    <p>
+        Na life lo ochina andamaina gift nuvve Vasanthii 💖
+Ee Ugadi sandarbham lo, nee navvu eppudu ilaane undali ani korukuntunna 😊
+Mana friendship ilaage forever strong ga undali 🌸<br>
+Ugadi ante kotha prarambham…
+Kani naa life lo best prarambham nuvvu ochinappude jarigindhi Maaa 💫
+Nuvvu naa pakkana unte chalu, anni rojulu festival la untayi 💕<br>
+Nuvvu unte naa life full happiness 😊
+Ee Ugadi nee life lo full success teesukuraali 🌟
+Stay same forever ra naa bestie 💖<br>
+Ee Ugadi nunchi nee life lo anni dreams nijam avvali ani korukuntunna 💫
+Nuvvu eppudu naa pakkane undali ❤️.
+Kani mana friendship matram evergreen 🌿💖
+Ee Ugadi nunchi nee life full happiness, love, success tho fill avvali 🌸<br>
+Happiessssttt ugadhiiiii raaa cutieeeeeeee❤️
+
+    </p>
+
+    <button onclick="playSong()">Play Song 🎵</button>
+
+    <audio id="song" src="_Arey_Arey_Manasa_Bgm_Ringtone_(by Fringster.com).mp3"></audio>
+</div>
+
+<script>
+function playSong() {
+    document.getElementById("song").play();
+}
+
+/* Flowers animation */
+setInterval(() => {
+    const flower = document.createElement("div");
+    flower.classList.add("flower");
+    flower.innerHTML = "🌸";
+
+    flower.style.left = Math.random() * 100 + "vw";
+    flower.style.animationDuration = (Math.random() * 3 + 3) + "s";
+
+    document.body.appendChild(flower);
+
+    setTimeout(() => flower.remove(), 6000);
+}, 300);
+
+/* Diyas animation */
+setInterval(() => {
+    const diya = document.createElement("div");
+    diya.classList.add("diya");
+    diya.innerHTML = "🪔";
+
+    diya.style.left = Math.random() * 100 + "vw";
+
+    document.body.appendChild(diya);
+
+    setTimeout(() => diya.remove(), 6000);
+}, 1000);
+</script>
+
+</body>
+</html>
